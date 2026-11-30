@@ -8,8 +8,6 @@
 
 **Base de datos:** `geografia` (MySQL 8.0). Tablas: `continente`, `pais`, `departamento` y `ciudad`.
 
-**Base de datos:** `geografia` (MySQL 8.0). Tablas: `continente`, `pais`, `departamento` y `ciudad`.
-
 ## Script
 
 El script completo está en [actividad-3.sql](actividad-3.sql). Cada bloque está identificado con un comentario (`-- Pregunta 1`, `-- Paso común C1`, etc.) y sigue el orden de trabajo de la guía.
