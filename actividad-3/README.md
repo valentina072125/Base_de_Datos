@@ -1,8 +1,12 @@
 # Actividad 3 · El territorio en datos
 
 **Estudiante:** Valentina Angulo Garces
+
 **Grupo:** Grupo 09
+
 **Integrantes:** Dylan David Gomez Martinez, Julio César Angulo Ramos, Valentina Angulo Garces
+
+**Base de datos:** `geografia` (MySQL 8.0). Tablas: `continente`, `pais`, `departamento` y `ciudad`.
 
 **Base de datos:** `geografia` (MySQL 8.0). Tablas: `continente`, `pais`, `departamento` y `ciudad`.
 
